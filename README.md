@@ -42,8 +42,8 @@ Push to `main` = live in about a minute once Pages is switched on.
 **Structure:** one self-contained `index.html` (includes base64 images), no build step. It was
 split out of `mohanw/saras-global-site` on 7 December 2026, with that repository's history kept.
 - Pages are `<section class="pg" id="...">` blocks; a small hash router (`route()`) shows one at a
-  time: `#home`, `#services`, `#suite` (Trader Suite overview and plans), `#simulator`, `#trader`, `#prism`, `#faq` (suite questions), `#about`, `#contact`, `#privacy`, `#risk`.
-- Sub-menus: Trader Suite (`#sub2`: suite, simulator, trader, prism, faq). The `G` list in the script says which pages belong to which sub-menu.
+  time: `#home`, `#services`, `#suite` (Trader Suite overview and plans), `#simulator`, `#trader`, `#prism`, `#portfolio` (MagixPortfolio, since 13 Dec 2026), `#faq` (suite questions), `#about`, `#contact`, `#privacy`, `#risk`.
+- Sub-menus: Trader Suite (`#sub2`: suite, simulator, trader, prism, portfolio, faq). The `G` list in the script says which pages belong to which sub-menu.
 - Each page except home gets a dark "band" header automatically; its eyebrow text comes from the
   `labels` map in the script.
 - Sign-in, sign-up and the products themselves are on the app at `https://app.saras-global.com`.
