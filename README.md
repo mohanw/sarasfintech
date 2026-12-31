@@ -42,7 +42,7 @@ Push to `main` = live in about a minute once Pages is switched on.
 **Structure:** one self-contained `index.html` (includes base64 images), no build step. It was
 split out of `mohanw/saras-global-site` on 7 December 2026, with that repository's history kept.
 - Pages are `<section class="pg" id="...">` blocks; a small hash router (`route()`) shows one at a
-  time: `#home`, `#services`, `#suite` (Trader Suite overview, free trial and price line), `#simulator`, `#trader`, `#prism`, `#portfolio` (MagixPortfolio, since 13 Dec 2026), `#faq` (suite questions), `#about`, `#contact`, `#privacy`, `#risk`.
+  time: `#home`, `#services`, `#suite` (Trader Suite overview, free trial and price line), `#simulator`, `#trader`, `#prism`, `#portfolio` (MagixPortfolio, since 13 Dec 2026), `#publications`, `#faq` (suite questions), `#about`, `#contact`, `#privacy`, `#risk`.
 - Sub-menus: Trader Suite (`#sub2`: suite, simulator, trader, prism, portfolio, faq). The `G` list in the script says which pages belong to which sub-menu.
 - Each page except home gets a dark "band" header automatically; its eyebrow text comes from the
   `labels` map in the script.
@@ -61,6 +61,10 @@ split out of `mohanw/saras-global-site` on 7 December 2026, with that repository
   separate count for each site, picked from the request's Origin.
 - **Contact:** email only for now. The app's contact endpoint accepts saras-global.com only
   (`CONTACT_ALLOWED_ORIGINS`) and replies from info@saras-global.com.
+
+**Publications (`#publications`, 31 Dec 2026):** articles, research papers and videos. The list and the articles are kept in `mohanw/saras-trader`
+(`publications/list.json`, see its README) and loaded from `https://saras-trader.com`; nothing is added here. The section is copied from that repository's
+`scripts/publications-section.html` with `scripts/build_publications_page.py --site sarasfintech` (edit it there, not here).
 
 **Security tags:** the `<head>` starts with a Content-Security-Policy meta tag, a referrer policy and a
 small script that hides the page when another site puts it in a frame (GitHub Pages can't send headers).
