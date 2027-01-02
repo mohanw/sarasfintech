@@ -45,7 +45,7 @@ split out of `mohanw/saras-global-site` on 7 December 2026, with that repository
   time: `#home`, `#services`, `#suite` (Trader Suite overview, free trial and price line), `#simulator`, `#trader`, `#prism`, `#portfolio` (MagixPortfolio, since 13 Dec 2026), `#publications`, `#faq` (suite questions), `#about`, `#contact`, `#privacy`, `#risk`.
 - Sub-menus: Trader Suite (`#sub2`: suite, simulator, trader, prism, portfolio, faq). The `G` list in the script says which pages belong to which sub-menu.
 - Each page except home gets a dark "band" header automatically; its eyebrow text comes from the
-  `labels` map in the script.
+  `labels` map in the script. The band runs the full width and its text starts on the same left line as the home page (`.phero`, 1 Jan 2027).
 - Sign-in, sign-up and the products themselves are on the app at `https://app.saras-trader.com`.
 - CSS tokens on `:root`, dark mode via `prefers-color-scheme` and `data-theme`. Building blocks:
   `.panel`, `.two`, `.cols`, `.btn` / `.btn.pri`, `.eyebrow`, `.lead`, `.note`, `ol.flow`, `.rs`
